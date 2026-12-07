@@ -1,4 +1,4 @@
-# pyramid-thinking — 피라미드 사고법 Claude 플러그인
+# Knowgram Claude 플러그인 모음 (pyramid-thinking 외)
 
 수평으로 흩어진 지식(How-to, 데이터)을 **L0 존재론 → L1 구조 → L2 선택·트레이드오프 → L3 실행**의
 4단계 수직 위계로 정돈하는 사고 프레임을 Claude에 심는 플러그인입니다.
@@ -12,13 +12,21 @@ Claude.ai 웹 채팅, Claude 데스크톱(Chat·Cowork), Claude Code 어디서�
 | 스킬 | `pyramid-lens` | 현상·전략·제품·사건을 L0~L3로 분해하고 원리 렌즈(성경·신화·열역학·진화·면역계·전쟁사·연금술)에 교차 매핑해 방향층/작동층 결합을 진단하는 심층 분석법 |
 | 훅 | `SessionStart` | 세션 시작·재개·`/clear`·컨텍스트 압축 때마다 짧은 핵심(`references/core.md`, 약 4.5KB)만 컨텍스트에 주입. 쓸지 판단하는 기준과 최소 절차만 담는다 |
 
+같은 마켓플레이스(`knowgram`)에 아래 플러그인도 있습니다. 필요한 것만 골라 설치하세요.
+
+| 플러그인 | 스킬 | 하는 일 |
+|---|---|---|
+| `feedback-altitude` | `feedback-altitude` | 지적·기준 변경·재발·완료 보고 직전에 지적의 의중과 문제 층위(내용·구조·방법/기준·작업 체계·목적)를 판정해 그 층위에서 대응하게 한다 |
+| `intent-review` | `intent-review` | 결과물을 완료로 보고하기 전, 만든 쪽과 기준을 분리하고 새 맥락 검토자가 관문식으로 통과/불합격을 가른다. 멈춤 규칙에서 `feedback-altitude`를 부른다 |
+| `tree-lens` | `tree-lens` | 트리 온톨로지(씨앗·몸통·가지·열매 / 주근·곁뿌리·잔뿌리)로 사람·인물·조직·공동체·AI 에이전트의 반복 패턴을 뿌리까지 분석하고 처방한다 |
+
 ## 설치
 
 ### Claude.ai · Claude 데스크톱 · Cowork
 
 1. **Customize → Plugins** 로 이동 (Cowork는 Cowork 탭에서 Customize)
 2. **Add → Add marketplace** 선택 후 `justbeatit0503-dot/ODD` 입력
-3. 목록에 뜬 **pyramid-thinking** 설치
+3. 목록에 뜬 **pyramid-thinking**(필요하면 **feedback-altitude**, **intent-review**, **tree-lens**도) 설치
 
 계정에 저장되므로 웹 채팅, 데스크톱, Cowork, Claude Code(로그인 계정이 같을 때)에서 다시 설치하지 않아도 따라옵니다.
 레포 대신 [`dist/pyramid-thinking.plugin`](https://github.com/justbeatit0503-dot/ODD/raw/main/dist/pyramid-thinking.plugin) 파일을 내려받아 **Add → Upload plugin**으로 올려도 됩니다.
@@ -28,6 +36,10 @@ Claude.ai 웹 채팅, Claude 데스크톱(Chat·Cowork), Claude Code 어디서�
 ```bash
 /plugin marketplace add justbeatit0503-dot/ODD
 /plugin install pyramid-thinking@knowgram
+# 필요한 것만 추가로
+/plugin install feedback-altitude@knowgram
+/plugin install intent-review@knowgram
+/plugin install tree-lens@knowgram
 ```
 
 Claude Code 2.1.275 이상이면 한 줄로도 됩니다: `/plugin install pyramid-thinking --marketplace justbeatit0503-dot/ODD`
@@ -73,6 +85,8 @@ plugins/pyramid-thinking/
 
 ```bash
 rm -f dist/pyramid-thinking.plugin && (cd plugins/pyramid-thinking && zip -r ../../dist/pyramid-thinking.plugin . -x "*.DS_Store")
+# 다른 플러그인도 같은 방식: 이름만 바꿔서
+for p in feedback-altitude intent-review tree-lens; do rm -f dist/$p.plugin && (cd plugins/$p && zip -r ../../dist/$p.plugin . -x "*.DS_Store"); done
 ```
 
 상시 요약을 고칠 때는 `references/core.md`를, 정의를 고칠 때는 `references/ontology.md`를 수정합니다. 두 파일의 용어가 어긋나지 않게 함께 확인하세요.

@@ -1,0 +1,18 @@
+{
+  "name": "tree-lens",
+  "version": "0.1.0",
+  "description": "'사람은 화분 속 나무다' 트리 온톨로지로 사람·인물·조직·공동체·AI 에이전트 같은 주도적 개체의 열매(말·행동)에서 뿌리(핵심신념·기억)까지 내려가 분석하고 처방하는 심층 렌즈",
+  "author": {
+    "name": "Knowgram",
+    "url": "https://github.com/justbeatit0503-dot"
+  },
+  "homepage": "https://github.com/justbeatit0503-dot/ODD",
+  "repository": "https://github.com/justbeatit0503-dot/ODD",
+  "keywords": [
+    "tree-lens",
+    "analysis",
+    "psychology",
+    "ontology",
+    "korean"
+  ]
+}

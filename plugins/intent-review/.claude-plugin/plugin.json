@@ -1,0 +1,18 @@
+{
+  "name": "intent-review",
+  "version": "0.1.0",
+  "description": "결과물을 완료·통과로 보고하기 전, 만든 쪽과 평가 기준을 분리해 요청자의 실제 의도로 통과/불합격을 가르는 관문식 검수 스킬",
+  "author": {
+    "name": "Knowgram",
+    "url": "https://github.com/justbeatit0503-dot"
+  },
+  "homepage": "https://github.com/justbeatit0503-dot/ODD",
+  "repository": "https://github.com/justbeatit0503-dot/ODD",
+  "keywords": [
+    "intent-review",
+    "review",
+    "qa",
+    "evaluation",
+    "korean"
+  ]
+}
