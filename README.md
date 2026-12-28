@@ -21,6 +21,7 @@ Claude.ai 웹 채팅, Claude 데스크톱(Chat·Cowork), Claude Code 어디서�
 | `tree-lens` | `tree-lens` | 트리 온톨로지(씨앗·몸통·가지·열매 / 주근·곁뿌리·잔뿌리)로 사람·인물·조직·공동체·AI 에이전트의 반복 패턴을 뿌리까지 분석하고 처방한다 |
 | `hci-review` | `hci-review` | 사람이 볼 산출물을 만들기 직전에 받는 사람의 인지 경로를 단계로 세어 줄이고, 한눈에 알아야 하는 것을 색·모양·위치로 옮긴다 |
 | `premium-deck-pdf` | `premium-deck-pdf` | 보고서급 시각 PDF(16:9)를 의도·근거 검증·구성·조판·자동 검사·PDF 출력까지 만든다. 설득형 덱과 해설·검증형 보고서 두 갈래, 조판 틀과 검사 스크립트 포함 |
+| `odd-gates` | (훅 묶음) | 목표 파일을 기준으로, 사람이 볼 산출물을 만들기 전과 보이기 직전에 독립 판정을 거치게 하는 관문들. Claude Code 전용이고 켜면 작업이 실제로 막힌다. 자세한 것은 `plugins/odd-gates/README.md` |
 
 ## 설치
 
@@ -44,6 +45,7 @@ Claude.ai 웹 채팅, Claude 데스크톱(Chat·Cowork), Claude Code 어디서�
 /plugin install tree-lens@knowgram
 /plugin install hci-review@knowgram
 /plugin install premium-deck-pdf@knowgram
+/plugin install odd-gates@knowgram   # 훅 묶음. 먼저 plugins/odd-gates/README.md 를 읽을 것
 ```
 
 Claude Code 2.1.275 이상이면 한 줄로도 됩니다: `/plugin install pyramid-thinking --marketplace justbeatit0503-dot/ODD`
@@ -90,7 +92,7 @@ plugins/pyramid-thinking/
 ```bash
 rm -f dist/pyramid-thinking.plugin && (cd plugins/pyramid-thinking && zip -r ../../dist/pyramid-thinking.plugin . -x "*.DS_Store")
 # 다른 플러그인도 같은 방식: 이름만 바꿔서
-for p in feedback-altitude intent-review tree-lens hci-review premium-deck-pdf; do rm -f dist/$p.plugin && (cd plugins/$p && zip -r ../../dist/$p.plugin . -x "*.DS_Store"); done
+for p in feedback-altitude intent-review tree-lens hci-review premium-deck-pdf odd-gates; do rm -f dist/$p.plugin && (cd plugins/$p && zip -r ../../dist/$p.plugin . -x "*.DS_Store"); done
 ```
 
 상시 요약을 고칠 때는 `references/core.md`를, 정의를 고칠 때는 `references/ontology.md`를 수정합니다. 두 파일의 용어가 어긋나지 않게 함께 확인하세요.
