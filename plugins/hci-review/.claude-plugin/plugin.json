@@ -1,0 +1,19 @@
+{
+  "name": "hci-review",
+  "version": "0.1.0",
+  "description": "사람이 보거나 받는 산출물을 처음 만들기 직전에, 받는 사람의 인지 경로를 단계로 세어 줄이고 한눈에 알아야 하는 것을 색·모양·위치로 옮기는 설계 검토 스킬",
+  "author": {
+    "name": "Knowgram",
+    "url": "https://github.com/justbeatit0503-dot"
+  },
+  "homepage": "https://github.com/justbeatit0503-dot/ODD",
+  "repository": "https://github.com/justbeatit0503-dot/ODD",
+  "keywords": [
+    "hci-review",
+    "hci",
+    "ux",
+    "cognitive-walkthrough",
+    "review",
+    "korean"
+  ]
+}

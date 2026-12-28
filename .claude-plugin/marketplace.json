@@ -9,8 +9,8 @@
     {
       "name": "pyramid-thinking",
       "source": "./plugins/pyramid-thinking",
-      "description": "피라미드 사고법(L0~L3) 상시 사고 프레임 + pyramid-lens 심층 분석 스킬 + 세션 시작 시 원문 주입 훅",
-      "version": "0.5.2",
+      "description": "피라미드 사고법(목적 → 구조 → 선택 → 실행) 상시 사고 프레임 + pyramid-lens 심층 분석 스킬 + 세션 시작 시 짧은 핵심을 주입하는 훅",
+      "version": "0.6.0",
       "category": "productivity",
       "tags": [
         "thinking-framework",
@@ -21,8 +21,8 @@
     {
       "name": "feedback-altitude",
       "source": "./plugins/feedback-altitude",
-      "description": "지적·기준 변경·재발·완료 보고 직전에 먼저 실행해, 지적의 의중과 문제 층위(내용·구조·방법/기준·작업 체계·계 정의)를 판정하고 그 층위에서 대응하게 하는 스킬",
-      "version": "0.1.0",
+      "description": "같은 근간의 지적이 두 번째 이상 나왔을 때, 겉모양이 아니라 결함을 만든 근간 원리로 묶어 세고 문제 층위(내용·구조·방법/기준·작업 체계·계 정의)에서 원리 문장으로 대응하게 하는 스킬",
+      "version": "0.2.0",
       "category": "productivity",
       "tags": [
         "feedback",
@@ -34,7 +34,7 @@
       "name": "intent-review",
       "source": "./plugins/intent-review",
       "description": "결과물을 완료·통과로 보고하기 전, 만든 쪽과 평가 기준을 분리해 요청자의 실제 의도로 통과/불합격을 가르는 관문식 검수 스킬",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "productivity",
       "tags": [
         "review",
@@ -52,6 +52,30 @@
         "analysis",
         "psychology",
         "ontology"
+      ]
+    },
+    {
+      "name": "hci-review",
+      "source": "./plugins/hci-review",
+      "description": "사람이 보거나 받는 산출물을 처음 만들기 직전에, 받는 사람의 인지 경로를 단계로 세어 줄이고 한눈에 알아야 하는 것을 색·모양·위치로 옮기는 설계 검토 스킬",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "hci",
+        "ux",
+        "review"
+      ]
+    },
+    {
+      "name": "premium-deck-pdf",
+      "source": "./plugins/premium-deck-pdf",
+      "description": "보고서급 시각 PDF(16:9)를 의도 잡기부터 근거 검증, 구성, 조판, 자동 겹침·근거 검사, 새 맥락 검토, PDF 출력까지 만드는 스킬. 설득형 덱과 해설·검증형 보고서 두 갈래 + 조판 틀과 검사 스크립트",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "deck",
+        "pdf",
+        "report"
       ]
     }
   ]

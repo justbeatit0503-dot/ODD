@@ -1,0 +1,19 @@
+{
+  "name": "premium-deck-pdf",
+  "version": "0.1.0",
+  "description": "보고서급 시각 PDF(16:9)를 의도 잡기부터 근거 검증, 구성, 조판, 자동 겹침·근거 검사, 새 맥락 검토, PDF 출력까지 만드는 스킬. 설득형 덱과 해설·검증형 보고서 두 갈래 + 조판 틀과 검사 스크립트",
+  "author": {
+    "name": "Knowgram",
+    "url": "https://github.com/justbeatit0503-dot"
+  },
+  "homepage": "https://github.com/justbeatit0503-dot/ODD",
+  "repository": "https://github.com/justbeatit0503-dot/ODD",
+  "keywords": [
+    "premium-deck-pdf",
+    "deck",
+    "pdf",
+    "report",
+    "slides",
+    "korean"
+  ]
+}
